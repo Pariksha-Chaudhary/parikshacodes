@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContactMe</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="#" class="logo">Portfolio</a>
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <nav class="navbar" id="navbar">
+            <a href="./index.html">Home</a>
+            <a href="./about.html">About</a>
+            <a href="./skills.html">Skills</a>
+            <a href="#">Portfolio</a>
+            <a href="./contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero-contact">
+
+        <div class="hero-content">
+            <h3>Have a project in mind?</h3>
+
+            <h1>
+                Turning <span>Ideas</span><br>
+                into <span>Real Projects</span>
+            </h1>
+
+            <p>
+                I’m a Python Full Stack Developer who loves building clean,
+                responsive, and user-friendly web applications.
+            </p>
+
+            <div class="hero-buttons">
+                <!-- <a href="#projects" class="btn-box">View Projects</a> -->
+                <a href="https://wa.me/919193969063?text=Hello%20Pariksha,%20let’s%20work%20together!"
+                    class="btn-outline" target="_blank">
+                    Let’s Work Together
+                </a>
+            </div>
+        </div>
+
+        <div class="contact-card" id="contact-form">
+            <h2>Fill the Details</h2>
+
+            <form onsubmit="sendWhatsApp(); return false;">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+
+                <button type="submit" class="btn-box">
+                    Send Message
+                </button>
+                <small class="form-note">
+                    Message will open in WhatsApp. Click send to complete.
+                </small>
+            </form>
+        </div>
+
+    </section>
+    
+    <script src="main.js"></script>
+
+</body>
+
+</html>

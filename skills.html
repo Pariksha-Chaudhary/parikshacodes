@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills</title>
+
+    <link rel="stylesheet" href="stylesheet.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+
+</head>
+
+<body>
+    <header class="header">
+        <a href="#" class="logo">Portfolio</a>
+        <div class="menu-toggle" id="menu-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <nav class="navbar" id="navbar">
+            <a href="./index.html">Home</a>
+            <a href="./about.html">About</a>
+            <a href="./skills.html">Skills</a>
+            <a href="#">Portfolio</a>
+            <a href="./contact.html">Contact</a>
+        </nav>
+    </header>
+
+
+    <section class="skills-section">
+        <h2 class="section-title"> <span>Technical </span>Skills</h2>
+        <div class="tech-skills">
+            <div class="tech-skill" data-percent="90">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+                <div class="skill-info">
+                    <span>HTML</span>
+                    <div class="progress-bar">
+                        <div>0%</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech-skill" data-percent="85">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+                <div class="skill-info">
+                    <span>CSS</span>
+                    <div class="progress-bar">
+                        <div>0%</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech-skill" data-percent="90">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+                    alt="Python Full Stack">
+                <div class="skill-info">
+                    <span>Python Full Stack</span>
+                    <div class="progress-bar">
+                        <div>0%</div>
+                    </div>
+                </div>
+            </div>
+            <div class="tech-skill" data-percent="88">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-original.svg" alt="Django">
+                <div class="skill-info">
+                    <span>Django</span>
+                    <div class="progress-bar">
+                        <div>0%</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tech-skill" data-percent="85">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL">
+                <div class="skill-info">
+                    <span>SQL</span>
+                    <div class="progress-bar">
+                        <div>0%</div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="tech-skill" data-percent="80">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+                <div class="skill-info">
+                    <span>React</span>
+                    <div class="progress-bar">
+                        <div>0%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="skills-section">
+        <h2 class="section-title"><span>Professional</span> Skills</h2>
+        <div class="prof-skills">
+            <div class="radial" data-percent="95">
+                <svg>
+                    <circle class="bg" cx="60" cy="60" r="50"></circle>
+                    <circle class="progress" cx="60" cy="60" r="50"></circle>
+                </svg>
+                <p>0%</p>
+                <span>Communication</span>
+            </div>
+
+            <div class="radial" data-percent="90">
+                <svg>
+                    <circle class="bg" cx="60" cy="60" r="50"></circle>
+                    <circle class="progress" cx="60" cy="60" r="50"></circle>
+                </svg>
+                <p>0%</p>
+                <span>Teamwork</span>
+            </div>
+
+            <div class="radial" data-percent="85">
+                <svg>
+                    <circle class="bg" cx="60" cy="60" r="50"></circle>
+                    <circle class="progress" cx="60" cy="60" r="50"></circle>
+                </svg>
+                <p>0%</p>
+                <span>Problem Solving</span>
+            </div>
+
+            <div class="radial" data-percent="80">
+                <svg>
+                    <circle class="bg" cx="60" cy="60" r="50"></circle>
+                    <circle class="progress" cx="60" cy="60" r="50"></circle>
+                </svg>
+                <p>0%</p>
+                <span>Leadership</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skill Overview Section -->
+<section class="skills-section">
+    <h2 class="section-title">Skill Overview</h2>
+    <div class="radar-container">
+        <canvas id="radarChart"></canvas>
+    </div>
+</section>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>
